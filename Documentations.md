@@ -40,7 +40,7 @@
 		Use @author authorname: to indicate the author name of everything. By default, the authorname of everything is Mohammad Fathi
 	</li>
 	<li>
-		Use @copyright copyright [information]: to document the copyright information of any element that can be documented
+		Use @copyright copyright [information]: to document the copyright information of any element that can be documented. The default copyrights of everything are for MiMFa Development Group
 	</li>
 	<li>
 		Use @license URL [licensename]: to display a hyperlink to a URL for a license
