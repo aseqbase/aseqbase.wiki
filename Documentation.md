@@ -1,4 +1,4 @@
-<h1>Comments Protocol</h1>
+<h2>Comments Protocol</h2>
 <p>It is necessary to pay attention to the following protocol for commenting in the development of modules, components, templates, libraries, etc.</p>
 <ul>
 	<li>
