@@ -16,6 +16,9 @@
 		Use @small, @medium, and @large: to indicate the size of the input box
 	</li>
 	<li>
+		Use @category categoryname: to specify a category to organize the documented element's package into
+	</li>
+	<li>
 		Use @internal: to indicate the property should not be visible in the front-end
 	</li>
 	<li>
@@ -28,6 +31,9 @@
 		Use @example /path/to/example.php [description]: to include an external example file with syntax highlighting
 	</li>
 	<li>
+		Use @link URL [linktext]: to display a hyperlink to a URL in the documentation
+	</li>
+	<li>
 		Use @see {file.ext, elementname, class::methodname(), class::$variablename, functionname(), function functionname}: to display a link to the documentation for an element, there can be an unlimited number of values separated by commas
 	</li>
 	<li>
@@ -35,6 +41,9 @@
 	</li>
 	<li>
 		Use @copyright copyright [information]: to document the copyright information of any element that can be documented
+	</li>
+	<li>
+		Use @license URL [licensename]: to display a hyperlink to a URL for a license
 	</li>
 </ul>	
 	
