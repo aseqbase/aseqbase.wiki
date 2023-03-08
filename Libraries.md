@@ -1,3 +1,1 @@
-<h2>
-Database
-</h2>
+<p>Many libraries have been created in the MiMFa aseqbase framework to simplify and standardize the development of <a href="https://github.com/mimfa/aseqbase/wiki/Libraries#modules">Modules</a>, <a href="https://github.com/mimfa/aseqbase/wiki/Libraries#components">Components</a>, <a href="https://github.com/mimfa/aseqbase/wiki/Libraries#templates">Templates</a>, etc.</p>
