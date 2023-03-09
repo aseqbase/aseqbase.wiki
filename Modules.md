@@ -1,5 +1,5 @@
-One or some related classes, that contain one or more routines. aseqbase contains several different modules, and each module serves unique and separate important operations.
-Module tends to refer to larger bundles. There's often a set of interfaces and the module tends to be able to stand on its own.
+<p>One or some related classes, that contain one or more routines. aseqbase contains several different modules, and each module serves unique and separate important operations.</p>
+<p>Module tends to refer to larger bundles. There's often a set of interfaces and the module tends to be able to stand on its own.</p>
 
 <h3>Development</h3>
 <p>The basic approach for implementing a web component generally looks something like this:</p>
