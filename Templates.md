@@ -1,4 +1,4 @@
-
+<p>Pre-designed layouts that allow you to arrange content onto a web page to quickly create a well-designed website.</p>
 
 <h3>Development</h3>
 <p>The basic approach for implementing a web template generally looks something like this:</p>
