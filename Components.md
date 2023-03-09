@@ -1,5 +1,5 @@
-<p>A suite of different technologies allows you to create reusable custom elements — with their functionality encapsulated away from the rest of your code — and utilize them in your web apps.
-Components on the other hand tend to be smaller bundles of code, often smaller than a full class. By their name, they tend to be a component of something larger.</p>
+<p>A suite of different technologies allows you to create reusable custom elements — with their functionality encapsulated away from the rest of your code — and utilize them in your web apps.</p>
+<p>Components on the other hand tend to be smaller bundles of code, often smaller than a full class. By their name, they tend to be a component of something larger.</p>
 
 <h3>Development</h3>
 <p>The basic approach for implementing a web component generally looks something like this:</p>
