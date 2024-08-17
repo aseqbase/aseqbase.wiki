@@ -1,13 +1,13 @@
 <h2 align="center">
 	<a href="http://aseqbase.ir" target="_blank">
-		<img alt="MiMFa aseqbase" width="20%" src="https://aseqbase.ir/.aseq/file/logo/logo.svg"/>
+		<img alt="MiMFa aseqbase" width="20%" src="https://aseqbase.ir/.aseq/asset/logo/logo.svg"/>
 		<br>
-		MiMFa <img alt="MiMFa aseqbase" height="18px" src="https://aseqbase.ir/.aseq/file/logo/brand-logo.svg"/>
+		MiMFa <img alt="MiMFa aseqbase" height="18px" src="https://aseqbase.ir/.aseq/asset/logo/brand-logo.svg"/>
 	</a>
 	<br><sub><a href="http://aseqbase.ir" target="_blank">a seq</a>uence-<a href="http://aseqbase.ir" target="_blank">base</a>d web development framework</sub>
 </h2>
 
-<p><a href="http://aseqbase.ir" target="_blank">MiMFa aseqbase</a> is a special framework for web development called "aseqbase" (a sequence-based framework) has been developed to implement safe, flexible, fast, and strong pure websites based on that, since 2018 so far.</p>
+<p><a href="http://aseqbase.ir" target="_blank">MiMFa aseqbase</a> is a special framework for web development called "aseqbase" (a sequence-based framework) has been developed to implement safe, flexible, fast, and strong pure websites based on that, since 2018.</p>
 
 <h3>Contributions</h3>
 <p>Contributions can take the form of new components or features, changes to existing features, tests, documentation (such as developer guides, user guides, examples, or specifications), bug fixes, optimizations, or just good suggestions.</p>
